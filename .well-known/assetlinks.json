@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.invite_souq_mw.twa",
+        "sha256_cert_fingerprints": ["BF:8A:E8:F5:18:EA:F4:42:37:ED:99:C9:73:D4:37:64:FE:F9:00:5B:5E:BF:64:06:07:C3:60:2A:43:12:20:4A"]
+      }
+    }]
